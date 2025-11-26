@@ -1,0 +1,1173 @@
+# Translation of Plugins - Dynamic XML Sitemaps Generator for Google - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Dynamic XML Sitemaps Generator for Google - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-10-20 18:57:35+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - Dynamic XML Sitemaps Generator for Google - Stable (latest release)\n"
+
+#: includes/Dashboard.php:429
+msgid "Docs"
+msgstr "Доки"
+
+#: includes/Notices.php:56 includes/Notices.php:74
+msgid "Hi, thank you for using Google XML Sitemaps Generator!"
+msgstr "Здравствуйте, спасибо за использование Google XML Sitemaps Generator!"
+
+#: includes/Notices.php:58
+msgid "If you like the plugin, please leave us a %s rating. A huge thank you from the team in advance!"
+msgstr "Если Вам понравился плагин, пожалуйста, оставьте нам оценку %s. Заранее огромное спасибо от команды!"
+
+#: includes/Notices.php:76
+msgid "If you want to unlock more features, please check out our %s."
+msgstr "Если Вы хотите разблокировать больше возможностей, ознакомьтесь с нашими %s."
+
+#: templates/partials/footer.php:15
+msgid "Rate %s"
+msgstr "Оценить %s"
+
+#: templates/partials/footer.php:16
+msgid "★★★★★"
+msgstr "★★★★★"
+
+#: templates/partials/navigation.php:148
+msgid "Save changes"
+msgstr "Записать изменения"
+
+#: templates/partials/sitemap-detector.php:14
+msgid "No static sitemap file was detected in this URL. %s"
+msgstr "В этом URL не было обнаружено ни одного статического файла sitemap. %s"
+
+#: includes/helpers.php:166
+msgid "XML Sitemaps Generator Pro Features"
+msgstr "Возможности XML Sitemaps Generator Pro"
+
+#: templates/sections/advanced/wp-cli.php:41
+msgid "Also, you can set Cron Job to generate sitemaps automatically using WP CLI command. Here is an example for daily cron job:"
+msgstr "Также вы можете настроить Cron Job для автоматической генерации sitemap, используя команду WP CLI."
+
+#: templates/sections/advanced/wp-cli.php:35
+msgid "You can find more information about WP CLI in"
+msgstr "Вы можете найти дополнительную информацию о WP CLI тут:"
+
+#: templates/sections/advanced/wp-cli.php:14
+msgid "WP CLI is a feature that allows you to generate sitemaps using the command line. You can use the following command to generate sitemaps:"
+msgstr ""
+"WP CLI — это функция, которая позволяет генерировать sitemap с помощью командной строки.\n"
+"Вы можете использовать следующую команду для генерации sitemap:"
+
+#: templates/sections/advanced/wp-cli.php:11
+msgid "WP CLI"
+msgstr "WP CLI"
+
+#: templates/sections/advanced/cronjob.php:78
+msgid "Hooking WP Cron into the System Task Scheduler"
+msgstr "Интеграция WP Cron с системным планировщиком задач"
+
+#: templates/sections/advanced/cronjob.php:77
+msgid "You can move the cron job to the system task scheduler by following the instructions"
+msgstr "Вы можете перенести cron job в системный планировщик задач, следуя инструкциям"
+
+#: templates/sections/advanced/cronjob.php:75
+msgid "Cron Job will run at the time you selected and will be triggered by WordPress Cron. It will clear all caches and re-generate Sitemaps."
+msgstr ""
+"Cron Job будет выполняться в выбранное вами время и запускаться через WordPress Cron.\n"
+"Он очистит весь кэш и заново сгенерирует Sitemap"
+
+#: templates/sections/advanced/cronjob.php:64
+msgid "Cron Job Next Run:"
+msgstr "Следующий запуск Cron Job:"
+
+#: templates/sections/advanced/cronjob.php:47
+msgid "Cron Job Run Time:"
+msgstr "Время выполнения Cron Job:"
+
+#: templates/sections/advanced/cronjob.php:31
+msgid "Cron Job is a feature that allows you to schedule the generation of sitemaps at specific times."
+msgstr "Cron Job — это функция, которая позволяет планировать генерацию sitemap в определённое время."
+
+#: templates/sections/advanced/cronjob.php:20
+msgid "Cron Job"
+msgstr "Cron планировщик"
+
+#: templates/sections/advanced/cache.php:220
+msgid "Disable Media Sitemap Cache Collection"
+msgstr "Отключить сбор кэша Media Sitemap"
+
+#: templates/sections/advanced/cache.php:226
+msgid "If you are having issues with Image and Video Sitemaps, you can try to disable Media Sitemap Cache Collection."
+msgstr "Если у вас возникают проблемы с Image и Video Sitemap, вы можете попробовать отключить сбор кэша Media Sitemap."
+
+#: templates/sections/video-sitemap/general-settings.php:101
+msgid "Vimeo"
+msgstr "Vimeo"
+
+#: templates/sections/video-sitemap/general-settings.php:53
+msgid "YouTube"
+msgstr "YouTube"
+
+#: templates/sections/image-sitemap/content.php:13
+msgid "This settings will be used for generating Image Sitemaps."
+msgstr "Эти настройки будут использоваться для генерации Image Sitemap."
+
+#: templates/sections/image-sitemap/general-settings.php:163
+msgid "AVIF"
+msgstr "AVIF"
+
+#: templates/sections/image-sitemap/general-settings.php:63
+msgid "Hide Image Previews"
+msgstr "Скрыть предпросмотр изображений"
+
+#: templates/sections/image-sitemap/general-settings.php:68
+msgid "If you are experiencing long loading times, hide image previews in your Sitemap. This will not affect SEO results."
+msgstr "Если вы сталкиваетесь с длительной загрузкой, скройте предпросмотры изображений в своем Sitemap. Это не повлияет на результаты SEO."
+
+#: templates/sections/general/exclude.php:71
+#: templates/sections/general/exclude.php:81
+#: templates/sections/google-news/exclude.php:71
+#: templates/sections/google-news/exclude.php:81
+msgid "Include only selected Categories, Tags and exclude all others:"
+msgstr "Включить только выбранные категории, тэги и исключить все остальные:"
+
+#: templates/sections/advanced/styles.php:75
+msgid "Hide Branding Marks"
+msgstr "Скрыть брендовые метки"
+
+#: templates/sections/advanced/styles.php:31
+msgid "Footer Text Color:"
+msgstr "Цвет текста в футере:"
+
+#: templates/sections/advanced/styles.php:27
+msgid "Sitemap Link Color:"
+msgstr "Цвет ссылки в Sitemap:"
+
+#: templates/sections/advanced/styles.php:23
+msgid "Sitemap Text Color:"
+msgstr "Цвет текста в Sitemap:"
+
+#: templates/sections/advanced/styles.php:19
+msgid "Sitemap Background Color:"
+msgstr "Цвет фона в Sitemap:"
+
+#: templates/sections/advanced/styles.php:11
+msgid "Header Background Color:"
+msgstr "Цвет фона в шапке сайта:"
+
+#: templates/sections/advanced/styles.php:15
+msgid "Header Text Color:"
+msgstr "Цвет текста в шапке сайта:"
+
+#: templates/sections/advanced/styles.php:44
+msgid "Customize colors of your Sitemap."
+msgstr "Настройте цвета вашего Sitemap."
+
+#: templates/sections/advanced/styles.php:40
+msgid "Sitemap Styles"
+msgstr "Стили Sitemap"
+
+#: templates/partials/navigation.php:95
+#: templates/sections/general/additional.php:75
+msgid "Cancel"
+msgstr "Отмена"
+
+#: templates/sections/general/additional.php:71
+msgid "Enter URLs separated by line:"
+msgstr "Введите URL, разделяя их построчно:"
+
+#: templates/sections/general/additional.php:65
+msgid "Add Bulk URLs"
+msgstr "Добавить список URL"
+
+#: templates/wizard/sitemap-structure.php:20
+msgid "with all links"
+msgstr "со всеми ссылками"
+
+#: templates/wizard/sitemap-structure.php:13
+msgid "with Inner Sitemaps"
+msgstr "с внутренними Sitemap"
+
+#: templates/wizard/main.php:139
+msgid "Back"
+msgstr "Назад"
+
+#: templates/wizard/main.php:132
+msgid "Get Pro Now"
+msgstr "Получить Pro"
+
+#: templates/wizard/main.php:130
+msgid "Unlock advanced features and enhance your sitemap with the Pro version."
+msgstr "Разблокируйте расширенные функции и улучшите свой sitemap с помощью версии Pro."
+
+#: templates/wizard/main.php:129
+msgid "Upgrade to Pro"
+msgstr "Обновить до Pro"
+
+#: templates/wizard/main.php:108
+msgid "Sitemap Cache improves the loading performance of your Sitemaps by storing links in the cache."
+msgstr "Кэш Sitemap улучшает производительность загрузки ваших Sitemap, сохраняя ссылки в кэше."
+
+#: templates/wizard/main.php:82
+msgid "Video Sitemap is a structured list of video URLs from your website's content, specifically designed to help Search Engines effectively index your site's videos, enhancing their visibility in search results."
+msgstr "Video Sitemap — это структурированный список видео-URL из контента вашего сайта, специально разработанный для того, чтобы помочь поисковым системам эффективно индексировать ваши видео и повышать их видимость в результатах поиска."
+
+#: templates/wizard/main.php:72
+msgid "Image Sitemap is a detailed list of image URLs from your website's content, specifically designed to help Search Engines effectively index your site's images, enhancing their visibility in search results."
+msgstr "Image Sitemap — это детализированный список URL изображений из контента вашего сайта, специально разработанный для того, чтобы помочь поисковым системам эффективно индексировать изображения и повышать их видимость в результатах поиска."
+
+#: templates/wizard/main.php:62
+msgid "Google News Sitemap is a structured list of your Post's URLs designed to help Google News efficiently index your site's news."
+msgstr "Google News Sitemap — это структурированный список URL ваших публикаций, созданный для того, чтобы Google News мог эффективно индексировать новости вашего сайта."
+
+#: templates/wizard/main.php:51
+msgid "HTML Sitemap is a collection of your website’s URLs created to assist Users in navigating through your site’s content."
+msgstr "HTML Sitemap — это набор URL вашего сайта, созданный для помощи пользователям в навигации по его контенту."
+
+#: templates/wizard/main.php:41
+msgid "XML Sitemap is a structured list of your website's URLs designed to help Search Engines efficiently index your site's content."
+msgstr "XML Sitemap — это структурированный список URL вашего сайта, созданный для того, чтобы поисковые системы могли эффективно индексировать его контент."
+
+#: templates/wizard/header.php:7
+msgid "Upgrade"
+msgstr "Улучшить"
+
+#: templates/sections/advanced/cache.php:41 templates/wizard/main.php:117
+msgid "Cache Expiration Time:"
+msgstr "Время жизни кэша:"
+
+#: includes/Wizard.php:42
+msgid "Finish"
+msgstr "Закончить"
+
+#: includes/Wizard.php:41 templates/wizard/main.php:143
+msgid "Continue"
+msgstr "Продолжлить"
+
+#: includes/Wizard.php:20
+msgid "Sitemaps Wizard"
+msgstr "Мастер настройки Sitemaps"
+
+#: includes/Wizard.php:19 templates/wizard/header.php:3
+msgid "Google XML Sitemaps Generator Wizard"
+msgstr "Мастер генерации Google XML Sitemaps"
+
+#: templates/sections/video-sitemap/general-settings.php:168
+msgid "Clear API Data Cache"
+msgstr "Очистить кэш данных API"
+
+#: templates/sections/video-sitemap/general-settings.php:155
+msgid "API Data Cache"
+msgstr "Кэш данных API"
+
+#: templates/sections/video-sitemap/general-settings.php:118
+msgid "Check Vimeo Access Token"
+msgstr "Проверить Vimeo Access Token"
+
+#: templates/sections/video-sitemap/general-settings.php:113
+msgid "Vimeo Access Token:"
+msgstr "Vimeo Access Token:"
+
+#: templates/sections/video-sitemap/general-settings.php:104
+msgid "This is required field for retrieving the data from Vimeo embeds if you are using them in Contents."
+msgstr "Это обязательное поле для получения данных с Vimeo embeds, если вы используете их в контенте."
+
+#: templates/sections/video-sitemap/general-settings.php:71
+msgid "Check YouTube API Key"
+msgstr "Проверить YouTube API Key"
+
+#: includes/Dashboard.php:206
+msgid "Vimeo Access Token passed the check successfully."
+msgstr "Vimeo Access Token проверку прошел успешно."
+
+#: includes/Dashboard.php:174
+msgid "Video API Data Cache cleared."
+msgstr "Кэш данных Video API очищен."
+
+#: includes/Dashboard.php:436
+msgid "Get Pro Version"
+msgstr "Получить Pro версию"
+
+#: templates/sections/general/custom-sitemaps.php:56
+msgid "Add Sitemap URL"
+msgstr "Добавить Sitemap URL"
+
+#: templates/sections/general/custom-sitemaps.php:35
+msgid "No Custom Sitemaps added!"
+msgstr "Пользовательские Sitemap не добавлены!"
+
+#: templates/sections/general/custom-sitemaps.php:28
+msgid "Custom XML Sitemap URL"
+msgstr "URL пользовательского XML Sitemap"
+
+#: templates/sections/general/custom-sitemaps.php:23
+msgid "You can select the Last Modified datetime for the Custom Sitemap or leave it empty (default) to always show the Current Datetime on Sitemap."
+msgstr "Вы можете выбрать дату и время последнего изменения для пользовательского Sitemap или оставить поле пустым (по умолчанию), чтобы всегда отображалась текущая дата и время в Sitemap."
+
+#: templates/sections/general/custom-sitemaps.php:19
+msgid "Enter XML Sitemap URL to your Sitemap Index. For example: https://example.com/static-sitemap.xml"
+msgstr "Введите XML Sitemap URL в индекс вашего Sitemap. Например: https://example.com/static-sitemap.xml"
+
+#: templates/sections/general/custom-sitemaps.php:18
+msgid "Custom XML Sitemap URL:"
+msgstr "Пользовательский XML Sitemap URL"
+
+#: templates/sections/general/custom-sitemaps.php:15
+msgid "Here you can add Custom XML Sitemaps URLs (ex: Static Sitemaps, XML Sitmaps created by other services, etc.) to your "
+msgstr "Здесь вы можете добавить URL пользовательских XML Sitemap (например: статические Sitemap, XML Sitemap, созданные другими сервисами и т.д.) в ваш "
+
+#: templates/sections/general/custom-sitemaps.php:12
+msgid "Custom Sitemaps"
+msgstr "Пользовательские Sitemaps"
+
+#: templates/partials/sitemap-detector.php:10
+msgid "Warning! Static Sitemap File was detected in this URL. Please remove this file from the WordPress Root Directory to use Dynamic Sitemap."
+msgstr "Внимание! Статический файл Sitemap обнаружен по этому URL. Пожалуйста, удалите этот файл из корневого каталога WordPress, чтобы использовать динамический Sitemap."
+
+#: templates/sections/general/sitemap-structure.php:51
+msgid "Number of links per page in Sitemap Index. Note: Setting a low limit per page may affect the speed of generating the Sitemap Index."
+msgstr "Количество ссылок на странице в индексе Sitemap. Примечание: установка низкого лимита ссылок на странице может повлиять на скорость генерации индекса Sitemap."
+
+#: templates/sections/general/sitemap-structure.php:50
+msgid "Links per page:"
+msgstr "Ссылок на странице:"
+
+#: templates/sections/google-news/general-settings.php:88
+msgid "Include posts older than 48 hours for informational purposes only. Note that they will NOT be indexed by Google News."
+msgstr "Включать публикации старше 48 часов только для справочных целей. Обратите внимание, что они не будут индексироваться в Google News."
+
+#: templates/sections/google-news/general-settings.php:82
+msgid "Include Older Posts"
+msgstr "Включить старые публикации"
+
+#: templates/sections/general/webserver-configuration.php:61
+msgid "Please note that you may need to adjust the rules based on your server configuration. Rules are generated dynamically according to your Settings."
+msgstr "Обратите внимание, что вам может потребоваться настроить правила в зависимости от конфигурации вашего сервера. Правила генерируются динамически в соответствии с вашими настройками."
+
+#: templates/sections/general/webserver-configuration.php:13
+msgid "As you are using NGINX web server, you may need to set up the following Rewrite Rules if you encounter 404 Not Found error for your sitemap:"
+msgstr "Так как вы используете веб-сервер NGINX, вам может потребоваться настроить следующие правила перезаписи (Rewrite Rules), если вы сталкиваетесь с ошибкой 404 Not Found для вашего sitemap:"
+
+#: templates/sections/general/webserver-configuration.php:11
+msgid "Webserver Configuration"
+msgstr "Конфигурация веб-сервера"
+
+#: templates/partials/preview-urls.php:82
+msgid "Multilingual Sitemap Index:"
+msgstr "Индекс многоязычных Sitemap:"
+
+#: includes/Sitemap.php:143
+msgid "Multilingual Sitemap"
+msgstr "Многоязычный Sitemap"
+
+#: templates/sections/general/general-settings.php:66
+msgid "Change API Key"
+msgstr "Изменить API Key"
+
+#: templates/sections/general/general-settings.php:43
+msgid "IndexNow Protocol informs search engines like Microsoft Bing, Seznam.cz, Naver, and Yandex about all updates of your website, including changes when saving Posts."
+msgstr "Протокол IndexNow информирует поисковые системы, такие как Microsoft Bing, Seznam.cz, Naver и Yandex, обо всех обновлениях вашего сайта, включая изменения при сохранении публикаций."
+
+#: templates/sections/general/general-settings.php:36
+msgid "Enable IndexNow Protocol (Microsoft Bing, Seznam.cz, Naver, Yandex)"
+msgstr "Включить протокол IndexNow (Microsoft Bing, Seznam.cz, Naver, Yandex)"
+
+#: templates/partials/footer.php:46 templates/partials/sidebar.php:142
+msgid "IndexNow Protocol"
+msgstr "Протокол IndexNow"
+
+#: templates/partials/navigation.php:55 templates/partials/sidebar.php:21
+msgid "Ping IndexNow Protocol"
+msgstr "Отклик IndexNow протокола"
+
+#. translators: %s: error message
+#: includes/IndexNow.php:81
+msgid "IndexNow Protocol Error: %s"
+msgstr "Ошибка протокола IndexNow: %s"
+
+#: includes/IndexNow.php:77
+msgid "IndexNow Protocol Invalid URL"
+msgstr "Неверный URL протокола IndexNow"
+
+#: includes/IndexNow.php:75
+msgid "IndexNow Protocol Invalid Api Key"
+msgstr "Неверный API KEY IndexNow протокола"
+
+#: includes/IndexNow.php:73
+msgid "IndexNow Protocol Invalid Request"
+msgstr "Неверный запрос протокола IndexNow"
+
+#: includes/IndexNow.php:69
+msgid "Changes successfully submitted to IndexNow"
+msgstr "Изменения успешно отправлены через IndexNow"
+
+#: includes/IndexNow.php:51
+msgid "IndexNow Protocol unknown error occurred"
+msgstr "Произошла неизвестная ошибка протокола IndexNow"
+
+#: includes/Dashboard.php:134
+msgid "IndexNow API Key changed successfully."
+msgstr "Ключ IndexNow API успешно изменён."
+
+#: templates/sections/general/additional.php:30
+#: templates/sections/general/custom-sitemaps.php:29
+msgid "Last Modified"
+msgstr "Последние изменение:"
+
+#: templates/sections/general/additional.php:20
+#: templates/sections/general/custom-sitemaps.php:21
+msgid "Last Modified:"
+msgstr "Последние изменение:"
+
+#: templates/sections/advanced/import-export.php:43
+msgid "Export Settings"
+msgstr "Экспортировать настройки"
+
+#: includes/ImportExport.php:37
+msgid "Invalid settings file or data."
+msgstr "Неверный файл настроек или данные."
+
+#: includes/ImportExport.php:27
+msgid "Settings imported successfully."
+msgstr "Настройки импортированные успешно"
+
+#: templates/partials/footer.php:4 templates/partials/sidebar.php:124
+#: templates/wizard/main.php:131
+msgid "Documentation"
+msgstr "Документация"
+
+#: templates/sections/advanced/import-export.php:7
+#: templates/sections/advanced/import-export.php:33
+msgid "Import Settings"
+msgstr "Импортировать настройки"
+
+#: templates/sections/general/additional.php:17
+msgid "URL to External Page:"
+msgstr "URL внешней страницы:"
+
+#: templates/sections/advanced/import-export.php:51
+msgid "Download Settings Data File"
+msgstr "Скачать файл настроек"
+
+#: templates/sections/advanced/import-export.php:45
+msgid "Here you can download your current Settings. Keep this safe as you can use it as a backup if anything goes wrong."
+msgstr "Здесь вы можете скачать текущие настройки. Сохраните их в надежном месте, так как они могут служить резервной копией на случай непредвиденных проблем."
+
+#: templates/sections/advanced/import-export.php:37
+msgid "Select the JSON file in order to Import Settings."
+msgstr "Выберите JSON файл для импорта настроек."
+
+#: templates/sections/general/exclude.php:16
+msgid "Please search and choose here Pages, Posts, Custom Posts, Categories and Tags that should be excluded from Sitemap:"
+msgstr "Пожалуйста, найдите и выберите здесь страницы, публикации, пользовательские публикации, категории и теги, которые должны быть исключены из Sitemap:"
+
+#: templates/sections/general/additional.php:22
+msgid "You can select the Last Modified datetime for the URL or leave it empty (default) to always show the Current Datetime on Sitemap."
+msgstr "Вы можете выбрать дату и время последнего изменения для URL или оставить поле пустым (по умолчанию), чтобы в Sitemap всегда отображалась текущая дата и время."
+
+#: templates/sections/general/additional.php:21
+#: templates/sections/general/custom-sitemaps.php:22
+msgid "(Optional)"
+msgstr "(Опционально)"
+
+#: templates/sections/general/additional.php:18
+msgid "Enter the URL to the External Page. For example: https://example.com/blog or www.example.com/account."
+msgstr "Введите URL внешней страницы. Например: https://example.com/blog или www.example.com/account."
+
+#: templates/sections/general/sitemap-structure.php:11
+#: templates/wizard/main.php:26
+msgid "Sitemap Structure"
+msgstr "Структура Sitemap"
+
+#: templates/post-meta-box.php:14 templates/post-meta-box.php:60
+#: templates/post-meta-box.php:71 templates/post-meta-box.php:90
+#: templates/post-meta-box.php:114
+msgid "Default"
+msgstr "По умолчанию"
+
+#: templates/post-meta-box.php:51
+msgid "Post Priority"
+msgstr "Приоритет записи"
+
+#: templates/post-meta-box.php:39
+msgid "Exclude from Sitemap"
+msgstr "Исключать из Sitemap"
+
+#: templates/partials/pro-badge.php:5
+msgid "Get Now"
+msgstr "Получать сейчас"
+
+#: includes/PostSettings.php:94
+msgid "XML Sitemap Options"
+msgstr "Настройки XML Sitemap"
+
+#: templates/post-meta-box.php:33
+msgid "Custom Sitemap Options for the Current Post such as Exclude from Sitemap, Post Priority, Post Frequency."
+msgstr "Пользовательские параметры Sitemap для текущей публикации, такие как: исключить из Sitemap, приоритет публикации, частота обновления публикации."
+
+#: templates/sections/general/sitemap-structure.php:29
+msgid "will be generated with Inner Sitemaps"
+msgstr "будет сгенерирован с внутренними Sitemap"
+
+#: templates/sections/general/sitemap-structure.php:37
+msgid "will be generated with all links"
+msgstr "будет сгенерирован со всеми ссылками"
+
+#: templates/post-meta-box.php:107
+msgid "Post Frequency"
+msgstr "Частота публикаций"
+
+#: templates/sections/general/exclude.php:49
+#: templates/sections/google-news/exclude.php:50
+msgid "Exclude Categories and Tags:"
+msgstr "Исключать категории и тэги:"
+
+#: templates/sections/google-news/output.php:18
+msgid "Google News for other languages:"
+msgstr "Google News для остальных языков:"
+
+#: templates/sections/general/xml-sitemap.php:35
+msgid "Sitemaps for other languages:"
+msgstr "Sitemaps для остальных языков:"
+
+#: templates/sections/general/sitemap-structure.php:36
+#: templates/wizard/sitemap-structure.php:19
+msgid "Single Sitemap"
+msgstr "Одиночный Sitemap"
+
+#: templates/sections/general/html-sitemap.php:35
+msgid "HTML Sitemaps for other languages:"
+msgstr "HTML Sitemap для других языков:"
+
+#. translators: Sitemap Index URL
+#: templates/xsl/sitemap.php:103
+msgid "<a href=\"%s\">&#8592; Sitemap Index</a>"
+msgstr "<a href=\"%s\">&#8592; Индекс Sitemap</a>"
+
+#: templates/sections/image-sitemap/general-settings.php:190
+msgid "Exclude Broken Images"
+msgstr "Исключить поврежденные изображения"
+
+#: includes/Sitemap.php:149 templates/sections/general/custom-sitemaps.php:16
+#: templates/sections/general/sitemap-structure.php:28
+#: templates/wizard/sitemap-structure.php:12
+msgid "Sitemap Index"
+msgstr "Индекс Sitemap"
+
+#: includes/Sitemap.php:130 includes/Sitemap.php:146
+msgid "Sitemap"
+msgstr "Sitemap"
+
+#: includes/Notices.php:79
+msgid "Yes, Read More"
+msgstr "Да, узнать больше"
+
+#: includes/Notices.php:77
+msgid "Pro version"
+msgstr "Про версия"
+
+#: includes/Notices.php:61
+msgid "Yes, Rate Now"
+msgstr "Да, оценить сейчас"
+
+#: templates/partials/rate-banner.php:19
+msgid "Dismiss"
+msgstr "Закрыть"
+
+#: includes/Notices.php:18
+msgid "Invalid nonce."
+msgstr "Неверный одноразовый номер."
+
+#: templates/sections/advanced/optimize.php:19
+msgid "Minimize Sitemap source code"
+msgstr "Минимизировать исходный код Sitemap"
+
+#: templates/sections/advanced/optimize.php:26
+msgid "Sitemap source code will be compressed into a single line."
+msgstr "Исходный код карты сайта будет сжат в одну строку."
+
+#: templates/wizard/main.php:127
+msgid "Pro Version"
+msgstr "Про версия"
+
+#: templates/sections/video-sitemap/general-settings.php:162
+msgid "Caching API Data improves performance by storing and reusing requested Video data from YouTube, Vimeo, and Twitter API."
+msgstr "Кэширование данных API повышает производительность за счет хранения и повторного использования запрошенных видеоданных из API YouTube, Vimeo и Twitter."
+
+#: templates/sections/general/general-settings.php:59
+msgid "Check API Key"
+msgstr "Проверить API Key"
+
+#: includes/Dashboard.php:190
+msgid "YouTube API key passed the check successfully."
+msgstr "API-ключ YouTube успешно прошёл проверку."
+
+#: templates/partials/navigation.php:157 templates/wizard/main.php:30
+msgid "Advanced"
+msgstr "Продвинутый режим"
+
+#: templates/sections/advanced/cache.php:205
+msgid "Clear cache when Page/Post created or updated"
+msgstr "Очищать кэш при обновлении записи или страницы"
+
+#: templates/sections/advanced/cache.php:199
+msgid "Smart Caching"
+msgstr "Умное кэширование"
+
+#: templates/sections/advanced/cache.php:181
+msgid "Clear Cache"
+msgstr "Очистить кэш"
+
+#: templates/sections/advanced/cache.php:91
+msgid "Last Cached Time:"
+msgstr "Последнее время кэширования:"
+
+#: templates/sections/advanced/cache.php:47 templates/wizard/main.php:122
+msgid "day(s)"
+msgstr "день (дни)"
+
+#: templates/sections/advanced/cache.php:46 templates/wizard/main.php:121
+msgid "hour(s)"
+msgstr "час(ов)"
+
+#: templates/sections/advanced/cache.php:45 templates/wizard/main.php:120
+msgid "minute(s)"
+msgstr "минут(ы)"
+
+#: templates/wizard/main.php:107
+msgid "Enable Sitemap Cache"
+msgstr "Включить кэширование Sitemap"
+
+#: templates/sections/advanced/cache.php:33
+msgid "All below options will be available after enabling Sitemap Cache. Sitemaps Content will be cached for faster loading."
+msgstr "Все перечисленные ниже параметры будут доступны после включения кэширования Sitemap. Содержимое Sitemap будет кэшироваться для более быстрой загрузки."
+
+#: templates/sections/advanced/cache.php:23
+msgid "Cache"
+msgstr "Кэширование"
+
+#: templates/partials/footer.php:26 templates/partials/sidebar.php:120
+msgid "Account & Premium Support"
+msgstr "Аккаунт и премиум поддержка"
+
+#: templates/partials/navigation.php:71 templates/partials/sidebar.php:29
+msgid "Clear Sitemaps Cache"
+msgstr "Очистить кэш Sitemap"
+
+#: includes/Dashboard.php:153 includes/Tools.php:42
+msgid "Sitemaps Cache cleared."
+msgstr "Кэш Sitemaps очищен."
+
+#. translators: %s is Cached Time
+#: includes/Cache.php:113
+msgid "%s ago"
+msgstr "%s тому назад"
+
+#: includes/Cache.php:114
+msgid "No Cache"
+msgstr "Без кэша"
+
+#: templates/sections/image-sitemap/general-settings.php:213
+msgid "Include Featured Images"
+msgstr "Включить избранные изображения"
+
+#: templates/sections/image-sitemap/general-settings.php:219
+msgid "Enabling this option includes Featured Images from Pages, Posts, and Custom Posts to your Image Sitemap."
+msgstr "Включение этой опции позволяет добавлять избранные изображения со страниц, публикаций и пользовательских публикаций в файл Sitemap для изображений."
+
+#: templates/sections/image-sitemap/general-settings.php:28
+msgid "All below options will be available after enabling Image Sitemap. Default Sitemap will only include Images that are used in Content."
+msgstr "Все перечисленные ниже параметры будут доступны после включения файла Sitemap для изображений. Файл Sitemap по умолчанию будет включать только изображения, используемые в контенте."
+
+#: templates/sections/image-sitemap/general-settings.php:237
+msgid "Include WooCommerce Gallery Images"
+msgstr "Включить изображения галереи WooCommerce"
+
+#: templates/sections/image-sitemap/general-settings.php:244
+msgid "Enabling this option includes WooCommerce Gallery Images from Products to your Image Sitemap."
+msgstr "Включение этой опции позволяет добавлять изображения галереи WooCommerce из раздела «Продукты» в вашу карту сайта изображений."
+
+#: templates/sections/video-sitemap/general-settings.php:65
+msgid "YouTube Data API v3 Key:"
+msgstr "Ключ данных YouTube API v3:"
+
+#: templates/sections/video-sitemap/general-settings.php:57
+msgid "This is required field for retrieving the data from Youtube embeds if you are using them in Contents."
+msgstr "Это обязательное поле для извлечения данных из встроенных видео Youtube, если вы используете их в контенте."
+
+#: templates/sections/video-sitemap/general-settings.php:39
+msgid "Video Sitemap URL:"
+msgstr "Video Sitemap URL:"
+
+#: templates/sections/video-sitemap/general-settings.php:19
+msgid "Enable Video Sitemap"
+msgstr "Включить Video Sitemap"
+
+#: templates/sections/video-sitemap/general-settings.php:28
+msgid "All below options will be available after enabling Video Sitemap. Sitemap will only include Videos that are used in Content."
+msgstr "Все перечисленные ниже параметры будут доступны после включения файла Sitemap для видео. Файл Sitemap будет включать только видео, используемые в контенте."
+
+#: templates/sections/image-sitemap/general-settings.php:134
+msgid "GIF"
+msgstr "GIF"
+
+#: templates/sections/image-sitemap/general-settings.php:92
+msgid "JPEG"
+msgstr "JPEG"
+
+#: templates/sections/image-sitemap/general-settings.php:106
+msgid "PNG"
+msgstr "PNG"
+
+#: templates/sections/image-sitemap/general-settings.php:149
+msgid "WEBP"
+msgstr "WEBP"
+
+#: templates/sections/image-sitemap/general-settings.php:120
+msgid "BMP"
+msgstr "BMP"
+
+#: templates/sections/image-sitemap/general-settings.php:81
+msgid "Allow Image Types in your Image Sitemap."
+msgstr "Разрешить типы изображений в вашем Image Sitemap."
+
+#: templates/sections/image-sitemap/general-settings.php:76
+msgid "Image MIME Types"
+msgstr "MIME-типы изображений"
+
+#: templates/sections/image-sitemap/general-settings.php:45
+msgid "Image Sitemap URL:"
+msgstr "Image Sitemap URL:"
+
+#: templates/sections/video-sitemap/content.php:13
+msgid "This settings will be used for generating Video Sitemap."
+msgstr "Эти настройки будут использоваться для генерации Image Sitemap."
+
+#: templates/sections/google-news/output.php:11
+msgid "Google News URL"
+msgstr "Google News URL"
+
+#: templates/sections/google-news/content.php:11
+#: templates/sections/image-sitemap/content.php:11
+#: templates/sections/video-sitemap/content.php:11
+msgid "Content Options"
+msgstr "Настройки содержимого"
+
+#: includes/Sitemap.php:140 templates/partials/navigation.php:44
+#: templates/partials/navigation.php:156 templates/partials/sidebar.php:76
+#: templates/sections/advanced/cache.php:150 templates/wizard/main.php:81
+msgid "Video Sitemap"
+msgstr "Video Sitemap"
+
+#: includes/Sitemap.php:137 templates/partials/navigation.php:36
+#: templates/partials/navigation.php:155 templates/partials/sidebar.php:68
+#: templates/sections/advanced/cache.php:137
+#: templates/sections/image-sitemap/general-settings.php:19
+#: templates/wizard/main.php:71
+msgid "Image Sitemap"
+msgstr "Image Sitemap"
+
+#: templates/partials/sidebar.php:92
+msgid "Elementor"
+msgstr "Elementor"
+
+#: templates/partials/sidebar.php:94
+msgid "Gutenberg"
+msgstr "Gutenberg"
+
+#: templates/partials/footer.php:42 templates/partials/sidebar.php:139
+msgid "Show up in Google News"
+msgstr "Показать в Google News"
+
+#: templates/partials/sidebar.php:96
+msgid "WPBakery (Visual Composer)"
+msgstr "WPBakery (Visual Composer)"
+
+#: templates/partials/sidebar.php:89
+msgid "can be displayed using Page Builder Widget or Shortcode"
+msgstr "можно отобразить с помощью виджета Page Builder или шорткода"
+
+#. Plugin Name of the plugin
+#: xml-sitemap-generator-for-google.php
+msgid "Google XML Sitemaps Generator"
+msgstr "Google XML Sitemaps Generator"
+
+#: templates/partials/sidebar.php:115
+msgid "Links"
+msgstr "Ссылки"
+
+#: templates/fields/select.php:12 templates/fields/select.php:18
+#: templates/fields/select.php:29 templates/sections/advanced/cache.php:61
+#: templates/sections/advanced/cache.php:67
+#: templates/sections/advanced/cache.php:78
+msgid "None"
+msgstr "Пусто"
+
+#: templates/partials/navigation.php:133 templates/partials/preview-urls.php:36
+#: templates/partials/sidebar.php:38
+msgid "Preview"
+msgstr "Просмотр"
+
+#: templates/partials/sidebar.php:107
+msgid "Read More"
+msgstr "Читать далее"
+
+#: includes/Dashboard.php:455
+msgid "Support"
+msgstr "Поддержка"
+
+#: templates/partials/footer.php:9 templates/partials/sidebar.php:127
+msgid "Support Forum"
+msgstr "Форум поддержки"
+
+#: templates/partials/sidebar.php:85
+msgid "Tips"
+msgstr "Подсказки"
+
+#: templates/partials/navigation.php:111 templates/partials/sidebar.php:15
+msgid "Tools"
+msgstr "Инструменты"
+
+#: templates/sections/google-news/keywords.php:13
+msgid "Keywords"
+msgstr "Ключевые слова"
+
+#: templates/sections/google-news/stock-tickers.php:29
+msgid "Once this option is enabled, you will be able to specify values under the custom Stock Tickers Taxonomy."
+msgstr "После включения этой опции вы сможете указывать значения в пользовательской таксономии Stock Tickers."
+
+#: templates/sections/google-news/stock-tickers.php:27
+msgid "Stock tickers are most commonly used in articles related to business."
+msgstr "Тикеры акций чаще всего используются в статьях, связанных с бизнесом."
+
+#: templates/sections/google-news/keywords.php:38
+msgid "Custom Keywords Taxonomy will be available for Posts after enabling this option."
+msgstr "Пользовательская таксономия Keywords станет доступна для публикаций после включения этой опции."
+
+#: templates/sections/google-news/keywords.php:30
+msgid "Categories"
+msgstr "Категории"
+
+#: templates/sections/google-news/keywords.php:23
+msgid "Keywords from:"
+msgstr "Ключевые слова из:"
+
+#: templates/sections/google-news/keywords.php:31
+msgid "Keywords Taxonomy"
+msgstr "Таксономия ключевых слов:"
+
+#: templates/sections/google-news/keywords.php:16
+msgid "Please select the source from which the Google News Keywords should be extracted."
+msgstr "Пожалуйста, выберите источник, из которого должны извлекаться ключевые слова для Google News."
+
+#: templates/partials/footer.php:58 templates/partials/sidebar.php:151
+msgid "XML Sitemap Validator"
+msgstr "Валидатор XML Sitemap"
+
+#: templates/partials/footer.php:54 templates/partials/sidebar.php:148
+msgid "Yandex Webmaster"
+msgstr "Яндекс Вебмастер"
+
+#: templates/partials/footer.php:50 templates/partials/sidebar.php:145
+msgid "Bing Webmaster Tools"
+msgstr "Инструменты вебмастера Bing"
+
+#: templates/partials/footer.php:38 templates/partials/sidebar.php:136
+msgid "Google News Help Center"
+msgstr "Справочный центр Google News"
+
+#: templates/partials/footer.php:34 templates/partials/sidebar.php:133
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: templates/partials/sidebar.php:106
+msgid " to take your Search Engine Optimization to the Next Level with unlocking Premium Features."
+msgstr " чтобы вывести поисковую оптимизацию на новый уровень, открыв доступ к премиум-функциям."
+
+#: templates/partials/sidebar.php:105
+msgid "Get Pro Version now"
+msgstr "Получить Про версию"
+
+#: templates/partials/navigation.php:63 templates/partials/sidebar.php:25
+msgid "Flush Rewrite Rules"
+msgstr "Правила перезаписи Flush"
+
+#: includes/Tools.php:36
+msgid "WordPress Rewrite Rules flushed."
+msgstr "Правила перезаписи WordPress очищены."
+
+#: includes/Dashboard.php:456 templates/partials/sidebar.php:130
+msgid "Rate ★★★★★"
+msgstr "Оцените ★★★★★"
+
+#: includes/Dashboard.php:28
+msgid "XML Sitemaps"
+msgstr "XML Sitemaps"
+
+#: includes/Dashboard.php:27
+msgid "Google XML Sitemaps Generator Settings"
+msgstr "Настройки Google XML Sitemaps Generator"
+
+#. Description of the plugin
+#: xml-sitemap-generator-for-google.php
+msgid "Greatly improves SEO by generating XML Sitemaps, HTML Sitemaps and Google News, helping search engines like Google, Bing, Yahoo and others index your site more effectively."
+msgstr "Значительно улучшает SEO, генерируя XML-карты сайта, HTML-карты сайта и новости Google, помогая поисковым системам, таким как Google, Bing, Yahoo и другим, более эффективно индексировать ваш сайт."
+
+#: templates/sections/google-news/keywords.php:29
+msgid "Tags"
+msgstr "Метки"
+
+#: templates/partials/navigation.php:153 templates/wizard/main.php:22
+msgid "General"
+msgstr "Общие"
+
+#: templates/sections/google-news/output.php:24
+msgid "Google News URL:"
+msgstr "Google News URL:"
+
+#: includes/Sitemap.php:134 templates/partials/navigation.php:28
+#: templates/partials/navigation.php:154 templates/partials/sidebar.php:60
+#: templates/sections/advanced/cache.php:124
+#: templates/sections/google-news/general-settings.php:19
+#: templates/wizard/main.php:61
+msgid "Google News"
+msgstr "Google News"
+
+#: templates/sections/google-news/content.php:13
+msgid "This settings will be used for generating your Google News."
+msgstr "Эти настройки будут использоваться для создания ваших новостей Google."
+
+#: templates/sections/google-news/exclude.php:36
+msgid "Exclude Posts:"
+msgstr "Исключить записи:"
+
+#: templates/sections/google-news/exclude.php:16
+msgid "Please search and choose here Posts that should be excluded from Google News:"
+msgstr "Пожалуйста, найдите и выберите здесь сообщения, которые следует исключить из Google News:"
+
+#: templates/sections/general/html-sitemap.php:29
+msgid "Here you can enable HTML Sitemap, customize Output URL and preview."
+msgstr "Здесь вы можете включить HTML-карту сайта, настроить выходной URL и предварительный просмотр."
+
+#: templates/sections/google-news/general-settings.php:36
+msgid "Publication Name:"
+msgstr "Название публикации:"
+
+#: templates/sections/general/posts-priority.php:39
+msgid "Comments Count"
+msgstr "Количество комментариев"
+
+#: templates/partials/navigation.php:12 templates/partials/sidebar.php:44
+#: templates/sections/advanced/cache.php:98
+#: templates/sections/general/xml-sitemap.php:19 templates/wizard/main.php:40
+msgid "XML Sitemap"
+msgstr "XML Sitemap"
+
+#: templates/sections/general/xml-sitemap.php:41
+msgid "XML Sitemap URL:"
+msgstr "XML Sitemap URL:"
+
+#: templates/sections/general/xml-sitemap.php:28
+msgid "Here you can enable XML Sitemap and customize Output URL."
+msgstr "Здесь вы можете включить XML Sitemap и настроить выходной URL."
+
+#: templates/sections/general/posts-priority.php:55
+msgid "Average Comments Count will be used for Priority Calculation"
+msgstr "Среднее количество комментариев будет использовано для расчета приоритета."
+
+#: templates/sections/general/posts-priority.php:54
+msgid "Comments Average"
+msgstr "Комментарии среднее"
+
+#: templates/sections/general/posts-priority.php:40
+msgid "Number of Post Comments will be used for Priority Calculation"
+msgstr "Количество комментариев к публикации будет использовано для расчета приоритета."
+
+#: templates/sections/general/posts-priority.php:25
+msgid "Posts will have the same priority which is defined in \"Sitemap Options\""
+msgstr "Публикации будут иметь тот же приоритет, который определен в «Параметрах карты сайта»."
+
+#: templates/sections/general/posts-priority.php:24
+msgid "Do not use Priority Calculation"
+msgstr "Не использовать расчет приоритета"
+
+#: templates/sections/general/posts-priority.php:17
+msgid "Please choose a priority for calculating each of posts:"
+msgstr "Пожалуйста, выберите приоритет для расчета каждой из записи:"
+
+#: templates/sections/general/posts-priority.php:13
+msgid "Posts Priority"
+msgstr "Приоритет записи"
+
+#: templates/sections/general/html-sitemap.php:41
+msgid "HTML Sitemap URL:"
+msgstr "HTML Sitemap URL:"
+
+#: templates/sections/google-news/output.php:13
+msgid "Here you can preview your Google News and customize Output URL."
+msgstr "Здесь вы можете предварительно просмотреть свои новости Google и настроить выходной URL."
+
+#: templates/partials/navigation.php:20 templates/partials/sidebar.php:52
+#: templates/partials/sidebar.php:88 templates/sections/advanced/cache.php:111
+#: templates/sections/general/html-sitemap.php:20 templates/wizard/main.php:50
+msgid "HTML Sitemap"
+msgstr "HTML Sitemap"
+
+#: templates/sections/general/exclude.php:36
+msgid "Exclude Pages/Posts:"
+msgstr "Исключить страницы/записи"
+
+#: templates/sections/general/additional.php:15
+msgid "External URLs which should be included in your Sitemap:"
+msgstr "Внешние URL-адреса, которые следует включить в ваш файл Sitemap:"
+
+#: templates/partials/pro-badge.php:2
+msgid "This feature is available on Premium version"
+msgstr "Эта функция доступна в версии Premium."
+
+#: includes/Dashboard.php:326
+msgid "Changes saved!"
+msgstr "Изменения сохранены!"
+
+#: templates/fields/autocomplete.php:17
+msgid "Type to Search..."
+msgstr "Начните писать для поиска..."
+
+#: templates/fields/frequency.php:9 templates/post-meta-box.php:15
+msgid "Always"
+msgstr "Всегда"
+
+#: templates/sections/general/sitemap-options.php:17
+#: templates/sections/general/sitemap-options.php:49
+#: templates/sections/google-news/content.php:18
+#: templates/sections/google-news/content.php:50
+#: templates/sections/image-sitemap/content.php:18
+#: templates/sections/image-sitemap/content.php:41
+#: templates/sections/video-sitemap/content.php:18
+#: templates/sections/video-sitemap/content.php:41
+msgid "Content"
+msgstr "Содержимое"
+
+#: templates/sections/general/sitemap-options.php:45
+#: templates/sections/google-news/content.php:45
+#: templates/sections/image-sitemap/content.php:35
+#: templates/sections/video-sitemap/content.php:35
+msgid "Custom Post Types"
+msgstr "Пользовательские типы записей"
+
+#: templates/fields/content.php:18 templates/fields/content.php:29
+#: templates/fields/content.php:40 templates/fields/post-row.php:18
+#: templates/fields/post-row.php:29 templates/fields/post-row.php:42
+#: templates/sections/general/exclude.php:13
+#: templates/sections/google-news/exclude.php:13
+msgid "Exclude"
+msgstr "Исключить"
+
+#: templates/sections/general/general-settings.php:11
+msgid "General Settings"
+msgstr "Общие настройки"
+
+#. Plugin URI of the plugin
+#: xml-sitemap-generator-for-google.php
+msgid "https://wordpress.org/plugins/xml-sitemap-generator-for-google/"
+msgstr "https://wordpress.org/plugins/xml-sitemap-generator-for-google/"
+
+#. Author URI of the plugin
+#: xml-sitemap-generator-for-google.php
+msgid "https://wpgrim.com/"
+msgstr "https://wpgrim.com/"
+
+#: templates/fields/content.php:16 templates/fields/content.php:26
+#: templates/fields/content.php:37 templates/fields/post-row.php:16
+#: templates/fields/post-row.php:26 templates/fields/post-row.php:39
+#: templates/sections/general/sitemap-options.php:18
+#: templates/sections/general/sitemap-options.php:50
+#: templates/sections/google-news/content.php:19
+#: templates/sections/google-news/content.php:51
+#: templates/sections/image-sitemap/content.php:19
+#: templates/sections/image-sitemap/content.php:42
+#: templates/sections/video-sitemap/content.php:19
+#: templates/sections/video-sitemap/content.php:42
+msgid "Include"
+msgstr "Включить"
+
+#: templates/fields/frequency.php:13 templates/post-meta-box.php:19
+msgid "Monthly"
+msgstr "Ежемесячно"
+
+#: templates/fields/frequency.php:15 templates/fields/frequency.php:23
+#: templates/post-meta-box.php:21
+msgid "Never"
+msgstr "Никогда"
+
+#: templates/sections/general/additional.php:28
+#: templates/sections/general/sitemap-options.php:19
+#: templates/sections/general/sitemap-options.php:51
+msgid "Priority"
+msgstr "Приоритет"
+
+#: includes/Dashboard.php:423
+msgid "Settings"
+msgstr "Настройки"
+
+#: templates/fields/frequency.php:12 templates/post-meta-box.php:18
+msgid "Weekly"
+msgstr "Еженедельно"
+
+#. Author of the plugin
+#: xml-sitemap-generator-for-google.php
+msgid "WPGrim"
+msgstr "WPGrim"
+
+#: templates/fields/frequency.php:14 templates/post-meta-box.php:20
+msgid "Yearly"
+msgstr "Ежегодно"
+
+#: templates/sections/general/additional.php:59
+msgid "Add New URL"
+msgstr "Добавить новый URL"
+
+#: templates/fields/frequency.php:11 templates/post-meta-box.php:17
+msgid "Daily"
+msgstr "Ежедневно"
+
+#: templates/fields/frequency.php:10 templates/post-meta-box.php:16
+msgid "Hourly"
+msgstr "Каждый час"
+
+#: templates/sections/general/sitemap-options.php:13
+msgid "This Options will be used for generating your Sitemap."
+msgstr "Эти настройки будут использоваться для генерации Sitemap."
+
+#: templates/sections/general/sitemap-options.php:11
+msgid "Sitemap Options"
+msgstr "Настройки Sitemap"
+
+#: templates/sections/general/additional.php:36
+msgid "No URLs added yet!"
+msgstr "Нет добавленных URL!"
+
+#: templates/sections/general/additional.php:29
+#: templates/sections/general/sitemap-options.php:20
+#: templates/sections/general/sitemap-options.php:52
+msgid "Update Frequency"
+msgstr "Частота обновления"
+
+#: templates/sections/general/additional.php:27
+msgid "URL to External Page"
+msgstr "URL внешней страницы:"
+
+#: templates/sections/general/additional.php:12
+msgid "Additional URLs"
+msgstr "Дополнительные URL"
+
+#: templates/sections/general/general-settings.php:22
+msgid "Add Sitemap Output URLs to site \"robots.txt\" file"
+msgstr "Добавить выходные URL-адреса карты сайта в файл robots.txt сайта"
+
+#: templates/sections/general/general-settings.php:13
+msgid "Basic Settings for your Sitemaps. Enabling all below options is recommended."
+msgstr "Базовые настройки файлов Sitemap. Рекомендуется включить все перечисленные ниже параметры."

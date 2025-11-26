@@ -1,0 +1,475 @@
+/**
+ * Стили для табличной версии страницы сравнения
+ * 
+ * Используется с шорткодом [westface_compare_table]
+ */
+
+/* ==========================================================================
+   Основной контейнер таблицы
+   ========================================================================== */
+
+.thwwc-compare-page{
+    display: none !important;
+}
+
+.site-content .wp-block-preformatted{
+    font-family: Roboto, Arial, sans-serif !important;
+}
+
+.westface-compare-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+    /* Скроллинг для мобильных */
+    -webkit-overflow-scrolling: touch;
+}
+
+/* ==========================================================================
+   Таблица сравнения
+   ========================================================================== */
+
+.westface-compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    /* Минимальная ширина для удобного чтения */
+    min-width: 600px;
+}
+
+.westface-compare-table td,
+.westface-compare-table th {
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   Sticky Product Row (Images + Titles + Remove buttons)
+   ========================================================================== */
+
+.compare-sticky-row {
+    background: #fff;
+    border-bottom: 3px solid #e0e0e0;
+    position: relative;
+}
+
+/* Cloned sticky row wrapper (created by JavaScript) */
+.compare-sticky-wrapper {
+    animation: slideDown 0.3s ease;
+    border-radius: 0;
+    background: #fff;
+}
+
+.compare-sticky-scroll-wrapper {
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    /* Hide scrollbar but keep functionality */
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE and Edge */
+}
+
+.compare-sticky-scroll-wrapper::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+
+.compare-sticky-table {
+    margin: 0 !important;
+    box-shadow: none !important;
+}
+
+.compare-sticky-clone {
+    /* Cloned row styles */
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.compare-sticky-row .compare-attribute {
+    vertical-align: top;
+    padding-top: 20px;
+}
+
+/* Product Cell Wrapper */
+.compare-product-cell {
+    padding: 15px !important;
+    vertical-align: top;
+}
+
+.compare-product-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Product Image with Remove Button */
+.compare-product-image {
+    position: relative;
+    width: 200px;
+    margin: 0 auto;
+}
+
+.compare-product-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
+/* Remove Button - Absolute positioning over image */
+.compare-remove-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--wf-color);
+    color: white;
+    border: none;
+    padding: 8px 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.compare-remove-btn:hover {
+    background: var(--primary-dark);
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.compare-remove-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.compare-remove-btn i {
+    font-size: 16px;
+}
+
+/* Product Title */
+.compare-product-title {
+    text-align: center;
+    width: 100%;
+    font-family: Roboto, Arial, sans-serif !important;
+}
+
+.compare-product-title a {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 1.4;
+    display: block;
+    transition: color 0.3s ease;
+}
+
+.compare-product-title a:hover {
+    color: var(--text-secondary);
+}
+
+/* Product category */
+.compare-product-category {
+    color: #999;
+    font-size: 13px;
+    font-weight: normal;
+    display: inline;
+}
+
+/* ==========================================================================
+   Table Body
+   ========================================================================== */
+
+.westface-compare-table tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+    transition: background 0.2s ease;
+}
+
+.westface-compare-table tbody tr:hover {
+    background: #f9f9f9;
+}
+
+.westface-compare-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+/* ==========================================================================
+   Table Cells
+   ========================================================================== */
+
+.westface-compare-table td {
+    padding: 15px;
+    vertical-align: top;
+    border-right: 1px solid #e0e0e0;
+}
+
+.westface-compare-table td:last-child {
+    border-right: none;
+}
+
+/* Attribute names column (sticky on horizontal scroll) */
+.compare-attribute {
+    font-weight: 600;
+    color: #555;
+    background: #fafafa;
+    width: 200px;
+    /* Sticky on horizontal scroll */
+    position: sticky;
+    left: 0;
+    z-index: 5;
+}
+
+/* Value columns */
+.compare-value {
+    text-align: center;
+    color: #333;
+    min-width: 150px;
+}
+
+/* ==========================================================================
+   Special Rows
+   ========================================================================== */
+
+/* Prices row */
+.compare-row-prices .compare-value {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.compare-row-prices .price {
+    display: inline-block;
+}
+
+.compare-row-prices .price del {
+    color: #999;
+    font-size: 14px;
+    margin-right: 5px;
+}
+
+.compare-row-prices .price ins {
+    text-decoration: none;
+    color: #e74c3c;
+}
+
+/* Descriptions row */
+.compare-row-descriptions .compare-value {
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 300px;
+}
+
+.compare-description {
+    color: #666;
+}
+
+/* Add to cart button row */
+.compare-row-addtocart .compare-value {
+    padding: 20px 15px;
+}
+
+/* .compare-row-addtocart .button {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #0073aa;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.compare-row-addtocart .button:hover {
+    background: #005177;
+} */
+
+/* ==========================================================================
+   Status and Labels
+   ========================================================================== */
+
+/* Missing value */
+.compare-na {
+    color: #999;
+    font-style: italic;
+}
+
+/* ==========================================================================
+   Empty State
+   ========================================================================== */
+
+.westface-compare-empty {
+    text-align: center;
+    padding: 60px 20px;
+    /* background: #f9f9f9; */
+    border-radius: 8px;
+}
+
+.westface-compare-empty p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* .westface-compare-empty .button {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #0073aa;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+.westface-compare-empty .button:hover {
+    background: #005177;
+} */
+
+/* ==========================================================================
+   Responsive Design
+   ========================================================================== */
+
+@media screen and (max-width: 768px) {
+    /* Mobile styles */
+    
+    /* Reduce attribute column width */
+    .compare-attribute {
+        width: 150px;
+        font-size: 14px;
+    }
+    
+    /* Smaller product images on mobile */
+    .compare-product-image {
+        width: 150px;
+    }
+    
+    /* Smaller remove button */
+    .compare-remove-btn {
+        width: 30px;
+        height: 30px;
+        padding: 6px;
+        top: 5px;
+        right: 5px;
+    }
+    
+    .compare-remove-btn i {
+        font-size: 14px;
+    }
+    
+    /* Reduce padding */
+    .westface-compare-table td,
+    .westface-compare-table thead th {
+        padding: 10px 8px;
+    }
+    
+    /* Reduce image size */
+    .compare-row-images .compare-value img {
+        max-width: 120px;
+    }
+    
+    /* Reduce font sizes */
+    .compare-row-prices .compare-value {
+        font-size: 16px;
+    }
+    
+    .compare-row-descriptions .compare-value {
+        font-size: 12px;
+    }
+    
+    /* Buttons full cell width */
+    .compare-row-addtocart .button {
+        width: 100%;
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    /* Further compression on very small screens */
+    .compare-attribute {
+        width: 100px;
+        font-size: 12px;
+    }
+    
+    .compare-value {
+        font-size: 12px;
+        min-width: 100px;
+    }
+    
+    .compare-product-image {
+        width: 100px;
+    }
+    
+    .compare-product-title a {
+        font-size: 13px;
+    }
+    
+    .compare-remove-btn {
+        width: 26px;
+        height: 26px;
+        padding: 5px;
+    }
+    
+    .compare-remove-btn i {
+        font-size: 12px;
+    }
+}
+
+/* ==========================================================================
+   Additional Effects
+   ========================================================================== */
+
+/* Fade in animation on load */
+.westface-compare-table-wrapper {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Row highlight on hover */
+.westface-compare-table tbody tr:hover .compare-attribute {
+    background: #f0f0f0;
+}
+
+/* Plugin integration styles */
+.westface-compare-table .thwwac-bin,
+.westface-compare-table .thwwac-remove-icon {
+    /* Trash icon from plugin */
+    display: inline-block;
+}
+
+/* Fade out animation for removed columns */
+@keyframes fadeOutColumn {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+}
+

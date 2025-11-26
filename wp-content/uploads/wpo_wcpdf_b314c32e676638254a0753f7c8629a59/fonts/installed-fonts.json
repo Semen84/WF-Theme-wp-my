@@ -1,0 +1,26 @@
+{
+    "open sans": {
+        "normal": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/OpenSans-Normal",
+        "bold": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/OpenSans-Bold",
+        "italic": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/OpenSans-Italic",
+        "bold_italic": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/OpenSans-BoldItalic"
+    },
+    "segoe": {
+        "normal": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/Segoe-Normal",
+        "bold": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/Segoe-Bold",
+        "italic": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/Segoe-Italic",
+        "bold_italic": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/Segoe-BoldItalic"
+    },
+    "roboto slab": {
+        "normal": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/RobotoSlab-Normal",
+        "bold": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/RobotoSlab-Bold",
+        "italic": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/RobotoSlab-Italic",
+        "bold_italic": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/RobotoSlab-BoldItalic"
+    },
+    "currencies": {
+        "normal": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/currencies",
+        "bold": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/currencies",
+        "italic": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/currencies",
+        "bold_italic": "\/var\/www\/demo_gromi_f_usr\/data\/www\/wf.gromi.fi\/wp-content\/uploads\/wpo_wcpdf_b314c32e676638254a0753f7c8629a59\/fonts\/currencies"
+    }
+}

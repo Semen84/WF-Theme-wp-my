@@ -1,0 +1,885 @@
+# Translation of Plugins - PDF Invoices &amp; Packing Slips for WooCommerce - Stable (latest release) in Finnish
+# This file is distributed under the same license as the Plugins - PDF Invoices &amp; Packing Slips for WooCommerce - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-11-08 12:42:38+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: fi\n"
+"Project-Id-Version: Plugins - PDF Invoices &amp; Packing Slips for WooCommerce - Stable (latest release)\n"
+
+#: woocommerce-pdf-invoices-packingslips.php:370
+msgid "To protect them, you must click the button below."
+msgstr "Suojataksesi ne, sinun tulee napsauttaa allaolevaa painiketta."
+
+#: woocommerce-pdf-invoices-packingslips.php:371
+msgid "Generate random temporary folder name"
+msgstr "Luo tilapäinen nimi kansiolle"
+
+#. translators: zero number
+#: includes/Documents/Invoice.php:510
+msgid "Disable document when the order total is %s"
+msgstr "Poista dokumentti käytöstä kun tilausten kokonaisarvo on %s"
+
+#: includes/Documents/Invoice.php:306 includes/Documents/PackingSlip.php:169
+msgid "Display customer notes"
+msgstr "Näytä asiakkaan tekemät huomiot"
+
+#. translators: directory path
+#: woocommerce-pdf-invoices-packingslips.php:369
+msgid "The PDF files in %s are not currently protected due to your site running on <strong>NGINX</strong>."
+msgstr "Kohteen %s PDF-tiedostoja ei ole tällä hetkellä suojattu, koska sivustosi toimii sivustolla <strong> NGINX </strong>."
+
+#: includes/Documents/Invoice.php:275 views/setup-wizard/display-options.php:21
+msgid "Only when different from billing address"
+msgstr "Vain kun se eroaa laskutusosoitteesta"
+
+#: includes/Documents/PackingSlip.php:138
+msgid "Only when different from shipping address"
+msgstr "Vain kun eroaa toimitusosoitteesta"
+
+#: includes/Settings/SettingsDebug.php:1016
+msgid "You can also add <code>&output=html</code> to the URL to apply this on a per-order basis."
+msgstr "Voit myös lisätä <code>&output=html</code> URL-osoitteeseen käyttääksesi tätä tilausta kohden."
+
+#: includes/Settings/SettingsDocuments.php:64 views/advanced-numbers.php:13
+msgid "untitled"
+msgstr "nimetön"
+
+#: includes/Settings/SettingsGeneral.php:184
+msgid "Enter the total height of the logo in mm, cm or in and use a dot for decimals.<br/>For example: 1.15in or 40mm"
+msgstr "Syötä logon kokonaiskorkeus millimetreinä, cm tai tuumaa ja käytä piste desimaalin tarkkuudella. <br/> Esimerkiksi: 1,15 tuumaa tai 40 mm"
+
+#: includes/Assets.php:91
+msgid "Are you sure you want to regenerate this document? This will make the document reflect the most current settings (such as footer text, document name, etc.) rather than using historical settings."
+msgstr "Haluatko varmasti luoda tämän asiakirjan uudelleen? Tämä saa asiakirjan heijastamaan viimeisimmät asetukset (kuten alatunnistetekstin, asiakirjan nimen jne.) Sen sijaan, että käytetään historiallisia asetuksia."
+
+#. translators: 1. document title
+#: includes/Documents/OrderDocument.php:546
+msgid "%s was regenerated"
+msgstr "%s regeneroitiin"
+
+#: includes/Settings/SettingsGeneral.php:176
+msgid "Logo height"
+msgstr "Logon korkeus"
+
+#. translators: 1. credit note title, 2. refund id
+#: includes/Documents/OrderDocument.php:541
+msgid "%1$s (refund #%2$s) was regenerated."
+msgstr "%s (refund #%s) uudistettiin."
+
+#: includes/Documents/Invoice.php:366
+msgid "More information"
+msgstr "Lisätietoja"
+
+#: includes/Documents/Invoice.php:365
+msgid "Using the Order Number as invoice number is not recommended as this may lead to gaps in the invoice number sequence (even when order numbers are sequential)."
+msgstr "Tilausnumeron käyttämistä laskunumerona ei suositella, koska tämä voi johtaa aukkoihin laskun numerosekvenssissä (jopa kun tilausnumerot ovat peräkkäisiä)."
+
+#: includes/Documents/Invoice.php:364
+#: includes/Settings/SettingsCallbacks.php:39
+msgid "Warning!"
+msgstr "Varoitus!"
+
+#: includes/Documents/Invoice.php:360 views/setup-wizard/display-options.php:84
+msgid "Order Number"
+msgstr "Tilausnumero"
+
+#: includes/Documents/Invoice.php:274 includes/Documents/Invoice.php:326
+#: includes/Documents/Invoice.php:358 includes/Documents/PackingSlip.php:137
+#: views/advanced-status.php:121 views/advanced-status.php:125
+#: views/advanced-status.php:151 views/advanced-status.php:176
+#: views/setup-wizard/display-options.php:20
+#: views/setup-wizard/display-options.php:61
+#: views/setup-wizard/display-options.php:82
+msgid "No"
+msgstr "Ei"
+
+#: includes/Documents/Invoice.php:328
+#: includes/Documents/OrderDocumentMethods.php:1360
+#: views/setup-wizard/display-options.php:63
+msgid "Order Date"
+msgstr "Tilauspäivämäärä"
+
+#: views/setup-wizard/show-action-buttons.php:30
+msgid "Show action buttons"
+msgstr "Näytä toimintapainikkeet"
+
+#: views/setup-wizard/show-action-buttons.php:5
+msgid "(You can always change this setting later via the Screen Options menu)"
+msgstr "(Voit aina muuttaa tätä asetusta myöhemmin Näyttöasetukset-valikossa)"
+
+#: views/setup-wizard/show-action-buttons.php:4
+msgid "Would you like to display the action buttons in your WooCommerce order list? The action buttons allow you to manually create a PDF."
+msgstr "Haluatko näyttää toimintapainikkeet WooCommerce-tilausluettelossasi? Toimintopainikkeiden avulla voit luoda PDF-tiedoston manuaalisesti."
+
+#: includes/Documents/Invoice.php:261
+msgid "Select one or more statuses"
+msgstr "Valitse yksi tai useampi tila"
+
+#: includes/Documents/Invoice.php:252
+msgid "Disable for:"
+msgstr "Poista käytöstä:"
+
+#: includes/SetupWizard.php:79 views/setup-wizard/show-action-buttons.php:3
+msgid "Action buttons"
+msgstr "Toimintapainikkeet"
+
+#: includes/Settings/SettingsGeneral.php:127
+msgid "With test mode enabled, any document generated will always use the latest settings, rather than using the settings as configured at the time the document was first created."
+msgstr "Kun testitila on käytössä, kaikki luodut asiakirjat käyttävät aina uusimpia asetuksia sen sijaan, että käytettäisiin asetuksia, jotka on määritetty silloin, kun asiakirja luotiin."
+
+#: includes/Settings/SettingsGeneral.php:119
+msgid "Test mode"
+msgstr "Testitila"
+
+#: includes/Admin.php:1739
+msgid "DEBUG output enabled"
+msgstr "Virheiden jäljitystila käytössä"
+
+#: includes/Documents/Invoice.php:562
+msgid "When enabled, the document will always reflect the most current settings (such as footer text, document name, etc.) rather than using historical settings."
+msgstr "Kun toiminto on käytössä, asiakirja heijastaa aina viimeisimmät asetukset (kuten alatunnisteteksti, asiakirjan nimi jne.) Sen sijaan, että käytetään historiallisia asetuksia."
+
+#: includes/Documents/Invoice.php:554
+msgid "Always use most current settings"
+msgstr "Käytä aina uusimpia asetuksia"
+
+#: wpo-ips-functions.php:363
+msgid "Error creating PDF, please contact the site owner."
+msgstr "Virhe luotaessa PDF, ota yhteyttä sivuston omistajaan."
+
+#: includes/Assets.php:90
+msgid "Are you sure you want to delete this document? This cannot be undone."
+msgstr "Haluatko varmasti poistaa tämän asiakirjan? Tätä ei voi peruuttaa."
+
+#: includes/Admin.php:177
+msgid "I am the wizard"
+msgstr "Olen velho"
+
+#: includes/Admin.php:176
+msgid "Jumpstart the plugin by following our wizard!"
+msgstr "Pikakäynnistä lisäosa seuraamalla ohjattua toimintoamme!"
+
+#: includes/Admin.php:177 views/advanced-tools.php:150
+#: views/advanced-tools.php:152
+msgid "Run the Setup Wizard"
+msgstr "Käytä opastettua asennusta"
+
+#: includes/Admin.php:362 includes/Documents/Invoice.php:327
+#: includes/Main.php:1333 views/setup-wizard/display-options.php:62
+msgid "Invoice Date"
+msgstr "Laskutus päivämäärä"
+
+#: includes/Settings/SettingsDebug.php:992
+msgid "Enable automatic cleanup"
+msgstr "Ota automaattinen puhdistus käyttöön"
+
+#. translators: number of days
+#: includes/Settings/SettingsDebug.php:999
+msgid "every %s days"
+msgstr "jokaisen %s päivä"
+
+#: views/setup-wizard/shop-name.php:4
+msgid "Lets quickly setup your invoice. Please enter the name and address of your shop in the fields on the right."
+msgstr "Antaa laskun nopeasti määrittää. Kirjoita myymälän nimi ja osoite oikeanpuoleisiin kenttiin."
+
+#: views/setup-wizard/shop-name.php:3
+msgid "Enter your shop name"
+msgstr "Kirjoita myymäläsi nimi"
+
+#: views/setup-wizard/paper-format.php:4
+msgid "Select the paper format for your invoice."
+msgstr "Valitse laskun paperimuoto."
+
+#: views/setup-wizard/logo.php:4
+msgid "Set the header image that will display on your invoice."
+msgstr "Aseta otsikkokuva, joka näkyy laskussa."
+
+#: views/setup-wizard/good-to-go.php:6
+msgid "Happy selling!"
+msgstr "Hyvää myyntiä!"
+
+#: views/setup-wizard/display-options.php:4
+msgid "Select some additional display options for your invoice."
+msgstr "Valitse laskulle joitain lisävaihtoehtoja."
+
+#: views/setup-wizard/attach-to.php:4
+msgid "Select to which emails you would like to attach your invoice."
+msgstr "Valitse, mihin sähköposteihin haluat liittää laskun."
+
+#: includes/SetupWizard.php:277
+msgid "Finish"
+msgstr "Valmis"
+
+#: includes/SetupWizard.php:275
+msgid "Skip this step"
+msgstr "Ohita tämä vaihe"
+
+#: includes/SetupWizard.php:274
+msgid "Next"
+msgstr "Seuraava"
+
+#: includes/SetupWizard.php:269
+msgid "Previous"
+msgstr "Edellinen"
+
+#: includes/SetupWizard.php:83
+msgid "Ready!"
+msgstr "Valmis!"
+
+#: includes/SetupWizard.php:75 views/setup-wizard/paper-format.php:3
+msgid "Paper format"
+msgstr "Paperimuoto"
+
+#: includes/SetupWizard.php:67
+msgid "Attachments"
+msgstr "Liitteet"
+
+#. translators: %s: email title
+#: includes/Admin.php:1531
+msgid "%s email notification manually sent."
+msgstr "%s sähköposti-ilmoitus lähetetty manuaalisesti."
+
+#: includes/Admin.php:583
+msgid "Save order & send email"
+msgstr "Tallenna tilaus ja lähetä sähköpostia"
+
+#: includes/Admin.php:511
+msgid "Send order email"
+msgstr "Lähetä tilaussähköposti"
+
+#: includes/SetupWizard.php:71 views/setup-wizard/display-options.php:3
+msgid "Display options"
+msgstr "Näyttöasetukset"
+
+#: includes/SetupWizard.php:63 views/setup-wizard/logo.php:3
+msgid "Your logo"
+msgstr "Logosi"
+
+#: languages/strings.php:11
+msgid "Send email"
+msgstr "Lähetä sähköposti"
+
+#: views/setup-wizard/good-to-go.php:4
+msgid "If you have any questions please have a look at our documentation:"
+msgstr "Jos sinulla on kysyttävää, katso ohjeet:"
+
+#: views/setup-wizard/good-to-go.php:3
+msgid "You are good to go!"
+msgstr "Voit aloita!"
+
+#: views/setup-wizard/attach-to.php:3
+msgid "Attach to..."
+msgstr "Liitä tähän..."
+
+#. translators: <a> tags
+#: views/attachment-settings-hint.php:11
+msgid "It looks like you haven't setup any email attachments yet, check the settings under <b>%1$sDocuments > Invoice%2$s</b>"
+msgstr "Näyttää siltä, että et ole vielä määrittänyt sähköpostin liitteitä, tarkista asetukset kohdasta <b>%s Documents > Lasku %s</b>"
+
+#: includes/Admin.php:135
+msgid "Actually, I have a complaint..."
+msgstr "Oikeastaan minulla on valitus..."
+
+#: includes/Admin.php:133
+msgid "Yes you deserve it!"
+msgstr "Kyllä, ansaitset sen!"
+
+#: includes/Admin.php:134
+msgid "Already did!"
+msgstr "Se on jo tehty!"
+
+#: includes/Admin.php:131
+msgid "It would mean a lot to us if you would quickly give our plugin a 5-star rating. Help us spread the word and boost our motivation!"
+msgstr "Se merkitsisi meille paljon, jos antaisit lisäosallemme viiden tähden arvosanan. Auta meitä levittämään sanaa ja lisää motivaatiota!"
+
+#. translators: rounded count
+#: includes/Admin.php:126
+msgid "Wow, you have created more than %d invoices with our plugin!"
+msgstr "Vau, olet luonut yli %d laskua lisäosallamme!"
+
+#: includes/Settings/SettingsGeneral.php:149
+msgid "Enable font subsetting"
+msgstr "Ota fonttijoukko käyttöön"
+
+#: includes/Settings/SettingsDebug.php:936
+msgid "Calculate document numbers (slow)"
+msgstr "Laske asiakirjanumerot (hidas)"
+
+#: includes/Settings/SettingsGeneral.php:155
+msgid "Font subsetting can reduce file size by only including the characters that are used in the PDF, but limits the ability to edit PDF files later. Recommended if you're using an Asian font."
+msgstr "Kirjaisin ongelmia voi pienentää tiedoston kokoa sisällyttämällä vain PDF-tiedostoissa käytettyjä merkkejä, mutta rajoittaa mahdollisuuksia muokata PDF-tiedostoja myöhemmin. Suositellaan, jos käytät aasialaista kirjasinta."
+
+#: views/advanced-tools.php:49 views/advanced-tools.php:53
+msgid "Remove temporary files"
+msgstr "Poista väliaikaiset tiedostot"
+
+#: includes/Main.php:1239
+msgid "Nothing to delete!"
+msgstr "Ei mitään poistettavaa!"
+
+#: includes/Admin.php:134 includes/Main.php:913
+#: includes/Settings/SettingsDebug.php:1389
+#: includes/Settings/SettingsGeneral.php:746
+#: views/attachment-settings-hint.php:12 views/extensions.php:135
+#: views/promo.php:34 woocommerce-pdf-invoices-packingslips.php:372
+#: woocommerce-pdf-invoices-packingslips.php:431
+#: woocommerce-pdf-invoices-packingslips.php:469
+#: woocommerce-pdf-invoices-packingslips.php:608
+msgid "Hide this message"
+msgstr "Piilota tämä viesti"
+
+#: views/extensions.php:71
+msgid "<b>Super versatile!</b> Can be used for any kind of reminder email (review reminders, repeat purchases)"
+msgstr "<b>Erittäin monipuolinen!</b> Voidaan käyttää kaikenlaisiin muistutusviesteihin (tarkista muistutukset, toista ostokset)"
+
+#: views/extensions.php:70
+msgid "Fully <b>WPML Compatible</b> – emails will be automatically sent in the order language."
+msgstr "Täysin <b>WPML-yhteensopiva</b> - sähköpostit lähetetään automaattisesti tilauskielellä."
+
+#: views/extensions.php:74
+msgid "Get WooCommerce Smart Reminder Emails"
+msgstr "Hanki WooCommerce -älykkäitä muistutusviestejä"
+
+#: views/extensions.php:72
+msgid "Integrates seamlessly with the PDF Invoices & Packing Slips plugin"
+msgstr "Integroituu saumattomasti PDF-laskut ja lähetyslistat -lisäosan kanssa"
+
+#: includes/Main.php:378
+msgid "You haven't selected any orders"
+msgstr "Et ole valinnut tilauksia"
+
+#: includes/Settings/SettingsDebug.php:275
+msgid "Fonts reinstalled!"
+msgstr "Fontit asennettu uudelleen!"
+
+#: views/advanced-tools.php:25
+msgid "Reinstall fonts"
+msgstr "Asenna fontit uudelleen"
+
+#: views/extensions.php:69
+msgid "Configure the exact requirements for sending an email (time after order, order status, payment method)"
+msgstr "Määritä tarkat sähköpostin lähettämistä koskevat vaatimukset (aika tilauksen jälkeen, tilauksen tila, maksutapa)"
+
+#: views/extensions.php:63
+msgid "Automatically send payment reminders to your customers"
+msgstr "Lähetä maksumuistutukset automaattisesti asiakkaillesi"
+
+#: views/extensions.php:15
+msgid "Professional features:"
+msgstr "Ammatilliset ominaisuudet:"
+
+#: views/extensions.php:12
+msgid "Premium PDF Invoice bundle: Everything you need for a perfect invoicing system"
+msgstr "Ensiluokkainen PDF-laskupaketti: kaikki mitä tarvitset täydelliseen laskutusjärjestelmään"
+
+#: includes/Documents/Invoice.php:618
+msgid "Invoice numbers are created by a third-party extension."
+msgstr "Laskunumerot luodaan kolmannen osapuolen laajennuksella."
+
+#: includes/Documents/Invoice.php:433
+msgid "Reset invoice number yearly"
+msgstr "Nollaa laskun numero vuosittain"
+
+#: includes/Documents/Invoice.php:385
+msgid "Number format"
+msgstr "Numeromuoto"
+
+#: includes/Documents/Invoice.php:379
+msgid "This is the number that will be used for the next document. By default, numbering starts from 1 and increases for every new document. Note that if you override this and set it lower than the current/highest number, this could create duplicate numbers!"
+msgstr "Tätä numeroa käytetään seuraavassa asiakirjassa. Oletusarvoisesti numerointi alkaa yhdestä ja kasvaa jokaisella uudella asiakirjalla. Huomaa, että jos ohitat tämän ja asetat sen pienemmäksi kuin nykyinen / suurin numero, tämä voi luoda kaksoisnumeroita!"
+
+#: includes/Documents/Invoice.php:351
+msgid "Display invoice number"
+msgstr "Näytä laskun numero"
+
+#: includes/Documents/Invoice.php:238 includes/Documents/PackingSlip.php:194
+msgid "Attach to:"
+msgstr "Liittää:"
+
+#: includes/Documents/Invoice.php:227 includes/Documents/PackingSlip.php:119
+msgid "Enable"
+msgstr "Ota käyttöön"
+
+#: includes/Documents/OrderDocument.php:1827
+msgid "Manual email"
+msgstr "Manuaalinen sähköposti"
+
+#: includes/Documents/OrderDocument.php:1824
+msgid "Admin email"
+msgstr "Järjestelmänvalvojan sähköposti"
+
+#. translators: %s: tax information
+#: includes/Documents/OrderDocumentMethods.php:1002
+msgid "(includes %s)"
+msgstr "(sisältää %s)"
+
+#: includes/Settings.php:132
+msgid "Documentation"
+msgstr "Ohjeet"
+
+#: includes/Settings/SettingsGeneral.php:143
+msgid "Enable this if your currency symbol is not displaying properly"
+msgstr "Ota tämä käyttöön, jos valuutasymboli ei näy oikein"
+
+#: includes/Settings/SettingsGeneral.php:137
+msgid "Extended currency symbol support"
+msgstr "Laajennettu valuutasymboli tuki"
+
+#: includes/Admin.php:2140 includes/Settings/SettingsCallbacks.php:913
+msgid "Save"
+msgstr "Tallenna"
+
+#. translators: document type
+#: includes/Main.php:537
+msgid "Document of type '%s' for the selected order(s) could not be generated"
+msgstr "Valitulle tilaukselle  '%s' olevaa asiakirja tyyppiä ei voitu luoda"
+
+#: views/extensions.php:68
+msgid "<b>Rich text editor</b> for the email text, including placeholders for data from the order (name, order total, etc)"
+msgstr "<b>Rich text editor</b> sähköpostitekstiin, mukaan lukien tilauksen tietojen tilamerkit (nimi, tilauksen kokonaismäärä jne.)"
+
+#: views/extensions.php:67
+msgid "<b>Completely automatic</b> scheduled emails"
+msgstr "<b>Täysin automaattiset</b> ajoitetut sähköpostit"
+
+#: views/extensions.php:65
+msgid "WooCommerce Smart Reminder emails"
+msgstr "WooCommerce -älykkäitä muistutusviestejä"
+
+#. translators: link
+#: includes/Documents/Invoice.php:621
+msgid "Configure it <a href=\"%s\">here</a>."
+msgstr "Määritä se <a href=\"%s\"> täällä </a>."
+
+#: includes/Settings.php:133
+msgid "Support Forum"
+msgstr "Tukifoorumit"
+
+#: includes/Settings.php:186
+msgid "Documents"
+msgstr "Ohjeet"
+
+#: includes/Settings/SettingsGeneral.php:168 views/setup-wizard/logo.php:13
+msgid "Set image"
+msgstr "Aseta kuva"
+
+#: includes/Settings/SettingsGeneral.php:169 views/setup-wizard/logo.php:14
+msgid "Remove image"
+msgstr "Poista kuva"
+
+#: includes/Settings/SettingsGeneral.php:190 includes/SetupWizard.php:59
+msgid "Shop Name"
+msgstr "Kaupan nimi"
+
+#: includes/Documents/Invoice.php:393
+msgid "Prefix"
+msgstr "Etuliite"
+
+#: includes/Settings/SettingsGeneral.php:400
+msgid "Extra template fields"
+msgstr "Lisäkentät"
+
+#: includes/Settings/SettingsGeneral.php:406
+msgid "Extra field 1"
+msgstr "Lisäkenttä 1"
+
+#: includes/Settings/SettingsGeneral.php:421
+msgid "Extra field 2"
+msgstr "Lisäkenttä 2"
+
+#: includes/Settings/SettingsGeneral.php:436
+msgid "Extra field 3"
+msgstr "Lisäkenttä 3"
+
+#: includes/Settings/SettingsCallbacks.php:828
+msgid "Image resolution"
+msgstr "Kuvan resoluutio"
+
+#: includes/Admin.php:361 includes/Admin.php:1937 includes/Assets.php:366
+#: includes/Documents/Invoice.php:359 includes/Main.php:1332
+#: views/setup-wizard/display-options.php:83
+msgid "Invoice Number"
+msgstr "Laskun numero"
+
+#: includes/Admin.php:522
+msgid "Create PDF"
+msgstr "Luo PDF"
+
+#: includes/Admin.php:1342
+msgid "h"
+msgstr "t"
+
+#: includes/Admin.php:1346
+msgid "m"
+msgstr "m"
+
+#: includes/Documents/Invoice.php:24 includes/Documents/Invoice.php:75
+#: includes/Frontend.php:76 includes/Settings/SettingsDebug.php:963
+#: views/settings-page.php:166
+msgid "Invoice"
+msgstr "Lasku"
+
+#: includes/Documents/OrderDocument.php:980
+msgid "Order Date:"
+msgstr "Tilauksen päiväys:"
+
+#: includes/Documents/Invoice.php:87
+#: includes/Documents/OrderDocumentMethods.php:1374
+msgid "Invoice Number:"
+msgstr "Laskun numero:"
+
+#: includes/Documents/OrderDocument.php:977
+msgid "Order Number:"
+msgstr "Tilauksen numero:"
+
+#: includes/Documents/OrderDocument.php:983
+msgid "Payment Method:"
+msgstr "Maksutapa:"
+
+#: languages/strings.php:14 wpo-ips-functions.php:998
+msgid "Product"
+msgstr "Tuote"
+
+#: languages/strings.php:15 wpo-ips-functions.php:999
+msgid "Quantity"
+msgstr "Määrä"
+
+#: languages/strings.php:16 wpo-ips-functions.php:1000
+msgid "Price"
+msgstr "Hinta"
+
+#: languages/strings.php:12
+msgid "Description"
+msgstr "Kuvaus"
+
+#: includes/Documents/OrderDocument.php:995
+msgid "Weight:"
+msgstr "Paino:"
+
+#: languages/strings.php:9
+msgid "Payment method"
+msgstr "Maksutapa"
+
+#: languages/strings.php:10
+msgid "Shipping method"
+msgstr "Toimitustapa"
+
+#: includes/Documents/OrderDocumentMethods.php:1033
+msgid "Subtotal"
+msgstr "Välisumma"
+
+#: includes/Documents/OrderDocumentMethods.php:1058
+msgid "Shipping"
+msgstr "Toimitus"
+
+#: includes/Documents/OrderDocumentMethods.php:1089
+msgid "Discount"
+msgstr "Alennus"
+
+#: includes/Documents/OrderDocumentMethods.php:1168 includes/Settings.php:455
+msgid "Total"
+msgstr "Yhteensä"
+
+#: includes/Documents/Invoice.php:267
+msgid "Display shipping address"
+msgstr "Näytä toimitusosoite"
+
+#: includes/Documents/Invoice.php:284 includes/Documents/PackingSlip.php:147
+msgid "Display email address"
+msgstr "Näytä sähköpostiosoite"
+
+#: includes/Documents/Invoice.php:295 includes/Documents/PackingSlip.php:158
+msgid "Display phone number"
+msgstr "Näytä puhelinnumero"
+
+#: includes/Documents/Invoice.php:319
+msgid "Display invoice date"
+msgstr "Näytä laskun päiväys"
+
+#: includes/Documents/PackingSlip.php:130
+msgid "Display billing address"
+msgstr "Näytä laskutusosoite"
+
+#: includes/Settings/SettingsDebug.php:1075
+msgid "Enable debug output"
+msgstr "Ota käyttöön testaus näyttö/tulokset"
+
+#: includes/Settings/SettingsDebug.php:1009
+msgid "Output to HTML"
+msgstr "Esitä HTML muodossa"
+
+#: includes/Settings/SettingsDebug.php:1015
+msgid "Send the template output as HTML to the browser instead of creating a PDF."
+msgstr "Esitä asiakirja selaimessa HTML-muotoisena jolloin PDF-tiedostoa ei luoda."
+
+#: views/extensions.php:6
+msgid "Check out these premium extensions!"
+msgstr "Tutustu näihin maksullisiin lisäosiin!"
+
+#: views/extensions.php:7
+msgid "click items to read more"
+msgstr "lue lisää, klikkaa riviä tai vasemmalla olevaa mustaa kolmiota"
+
+#: views/extensions.php:17 views/extensions.php:47
+msgid "Email/print/download <b>PDF Credit Notes & Proforma invoices</b>"
+msgstr "Sähköposti/tulosta/lataa <b>PDF-luottomuistiot (hyvitykset) & Proforma-laskut</b>"
+
+#: views/extensions.php:19 views/extensions.php:49
+msgid "Attach <b>up to 3 static files</b> (for example a terms & conditions document) to the WooCommerce emails of your choice."
+msgstr "Liitä <b>jopa 3 asiakirjaa</b> (kuten esim. kauppa- ja toimitusehdot asiakirja) haluamiisi WooCommerce sähköposteihin."
+
+#: views/extensions.php:20 views/extensions.php:50
+msgid "Use <b>separate numbering systems</b> and/or format for proforma invoices and credit notes or utilize the main invoice numbering system"
+msgstr "Käytä <b>erillistä numerointijärjestelmää</b> ja/tai muotoile Proforma-laskut ja luottomuistiot (=hyvitykset) tai käytä tavallista laskujen numerointijärjestelmää"
+
+#: views/extensions.php:21 views/extensions.php:51
+msgid "<b>Customize</b> the <b>shipping & billing address</b> format to include additional custom fields, font sizes etc. without the need to create a custom template."
+msgstr "<b>Mukauta</b> <b>toimitus- ja laskutus osoitteen</b> muotoa, esim. lisää mukautettuja kenttiä, kirjasin kokoja jne. - ei ole tarvetta tehdä mukautettua sivupohjaa."
+
+#: views/extensions.php:22 views/extensions.php:52
+msgid "Use the plugin in multilingual <b>WPML</b> setups"
+msgstr "Käytä lisäosaa monikielisillä <b>WPML</b> sivustoilla"
+
+#: views/extensions.php:90
+msgid "WooCommerce Automatic Order Printing"
+msgstr "WooCommerce automaattinen tilauksen tulostus"
+
+#: views/extensions.php:24 views/extensions.php:104
+msgid "Advanced, customizable templates"
+msgstr "Kehittyneet, mukautettavat sivupohjat"
+
+#: views/extensions.php:27 views/extensions.php:108
+msgid "Two extra stylish premade templates (Modern & Business)"
+msgstr "Kaksi tyylikästä sivupohjaa (moderni ja yritys; Modern & Business)"
+
+#: includes/Documents/OrderDocument.php:971
+msgid "Billing Address:"
+msgstr "Laskutusosoite:"
+
+#: includes/Documents/OrderDocument.php:974
+msgid "Shipping Address:"
+msgstr "Toimitusosoite:"
+
+#: includes/Documents/OrderDocument.php:989
+msgid "Shipping Method:"
+msgstr "Toimitustapa:"
+
+#: languages/strings.php:6
+msgid "Tax rate"
+msgstr "Vero%"
+
+#: includes/Documents/OrderDocumentMethods.php:1165
+msgid "Total ex. VAT"
+msgstr "Yhteensä (ei sis. alv)"
+
+#: includes/Documents/OrderDocument.php:992
+msgid "SKU:"
+msgstr "Tuotetunnus/SKU:"
+
+#: includes/Documents/Invoice.php:111
+msgid "Ship To:"
+msgstr "Toimitusosoite:"
+
+#. translators: email link
+#: views/extensions.php:122
+msgid "For custom templates, contact us at %s."
+msgstr "Mukautettuja sivupohjia, ota yhteyttä osoitteessa %s."
+
+#: views/extensions.php:43
+msgid "Go Pro: Proforma invoices, credit notes (=refunds) & more!"
+msgstr "Valitse Pro-versio: Proforma-laskut, luottomuistiot (=hyvitykset) & muuta!"
+
+#: includes/Documents/Invoice.php:99
+msgid "Invoice Date:"
+msgstr "Laskun päiväys:"
+
+#: includes/Settings/SettingsGeneral.php:444
+msgid "This is footer column 3 in the <i>Modern (Premium)</i> template"
+msgstr "Tämä on alapalkin 3. sarake <i>Modern (Premium)</i> -sivupohjassa"
+
+#: includes/Settings/SettingsGeneral.php:429
+msgid "This is footer column 2 in the <i>Modern (Premium)</i> template"
+msgstr "Tämä on alapalkin 2. sarake <i>Modern (Premium)</i> -sivupohjassa"
+
+#: includes/Settings/SettingsGeneral.php:414
+msgid "This is footer column 1 in the <i>Modern (Premium)</i> template"
+msgstr "Tämä on alapalkin 1. sarake <i>Modern (Premium)</i> -sivupohjassa"
+
+#: includes/Documents/Invoice.php:402
+msgid "Suffix"
+msgstr "Loppuliite"
+
+#: includes/Documents/Invoice.php:373
+msgid "Next invoice number (without prefix/suffix etc.)"
+msgstr "Seuraavan laskun numero (ilman etu/loppuliitettä tms.)"
+
+#: includes/Settings/SettingsGeneral.php:386
+msgid "Footer: terms & conditions, policies, etc."
+msgstr "Alapalkki: kauppa- ja toimitusehdot, jne."
+
+#: includes/Settings/SettingsGeneral.php:167 views/setup-wizard/logo.php:12
+msgid "Select or upload your invoice header/logo"
+msgstr "Valitse tai siirrä palvelimelle laskun otsake/logo"
+
+#: includes/Settings/SettingsGeneral.php:161
+msgid "Shop header/logo"
+msgstr "Kaupan otsake/logo"
+
+#: includes/Documents/OrderDocumentMethods.php:96
+#: includes/Documents/OrderDocumentMethods.php:206
+msgid "N/A"
+msgstr "Ei saatavana"
+
+#: views/extensions.php:26 views/extensions.php:107
+msgid "Completely customize the invoice contents (prices, taxes, thumbnails) to your needs with a drag & drop customizer"
+msgstr "Voit täysin mukauttaa laskun sisällön (hinta, verot, pikkukuvat) jotta se palvelee tarpeitasi. Teet sen helposti vedä & pudota mukauttajalla"
+
+#: views/extensions.php:89
+msgid "Check out the WooCommerce Automatic Order Printing extension from our partners at Simba Hosting"
+msgstr "Tutustu kumppanimme (Simba Hosting) WooCommerce Automatic Order Printing -lisäosaan"
+
+#: includes/Documents/Invoice.php:411
+msgid "Padding"
+msgstr "Täyte"
+
+#: includes/Documents/PackingSlip.php:24 includes/Documents/PackingSlip.php:44
+msgid "Packing Slip"
+msgstr "Lähetyslista"
+
+#. translators: Premium Templates link
+#: views/extensions.php:113
+msgid "Check out the Premium PDF Invoice & Packing Slips templates at %s."
+msgstr "Tutustu maksullisiin Premium PDF laskut ja lähetyslistat -sivupohjiin osoitteessa %s."
+
+#: views/extensions.php:83
+msgid "Automatically send new orders or packing slips to your printer, as soon as the customer orders!"
+msgstr "Heti kun asiakas tilaa, lähetä uusi tilaus tai lähetyslistat tulostimelle!"
+
+#: views/extensions.php:18 views/extensions.php:48
+msgid "Send out a separate <b>notification email</b> with (or without) PDF invoices/packing slips, for example to a drop-shipper or a supplier."
+msgstr "Lähetä erillinen <b>ilmoitus sähköpostilla</b> joko PDF-laskun / lähetyslistan kanssa tai ilman sitä, esimerkiksi kuljettajalle tai toimittajalle."
+
+#: languages/strings.php:5
+msgid "VAT"
+msgstr "ALV"
+
+#: languages/strings.php:13
+msgid "SKU"
+msgstr "SKU"
+
+#. translators: document type
+#: includes/Documents/Invoice.php:142 includes/Documents/Invoice.php:398
+#: includes/Documents/Invoice.php:407 includes/Documents/Invoice.php:415
+#: includes/Documents/Invoice.php:426
+msgid "invoice"
+msgid_plural "invoices"
+msgstr[0] "lasku"
+msgstr[1] "laskut"
+
+#: includes/Settings.php:106 includes/Settings.php:107
+msgid "PDF Invoices"
+msgstr "PDF-laskut"
+
+#: includes/Assets.php:131 includes/Settings.php:119
+#: includes/Settings/SettingsDebug.php:1539
+#: includes/Settings/SettingsEDI.php:34
+msgid "Settings"
+msgstr "Asetukset"
+
+#: includes/Documents/Invoice.php:646 includes/Documents/PackingSlip.php:233
+#: includes/Settings.php:182 includes/Settings/SettingsDebug.php:786
+msgid "General"
+msgstr "Yleiset"
+
+#: includes/Settings/SettingsDebug.php:1540 views/advanced-status.php:17
+#: views/advanced-status.php:211
+msgid "Status"
+msgstr "Tila"
+
+#: includes/Settings/SettingsGeneral.php:60
+msgid "General settings"
+msgstr "Yleiset asetukset"
+
+#: includes/Settings/SettingsGeneral.php:73
+msgid "Download the PDF"
+msgstr "Lataa PDF-tiedosto"
+
+#: includes/Settings/SettingsGeneral.php:74
+msgid "Open the PDF in a new browser tab/window"
+msgstr "Avaa PDF-tiedosto uudessa selainikkunassa/välilehdellä"
+
+#: includes/Settings/SettingsGeneral.php:81
+msgid "Choose a template"
+msgstr "Valitse sivupohja"
+
+#: includes/Settings/SettingsGeneral.php:104
+msgid "Paper size"
+msgstr "Paperin koko"
+
+#: includes/Documents/Invoice.php:444
+msgid "Allow My Account invoice download"
+msgstr "Salli laskun lataaminen omalta tililtä"
+
+#: includes/Documents/Invoice.php:452
+msgid "Only for specific order statuses (define below)"
+msgstr "Vain kun laskun tila on jokin alla luetelluista tiloista"
+
+#: includes/Documents/Invoice.php:276 includes/Documents/Invoice.php:453
+#: includes/Documents/PackingSlip.php:139
+#: views/setup-wizard/display-options.php:22
+msgid "Always"
+msgstr "Aina"
+
+#: includes/Documents/Invoice.php:454
+msgid "Never"
+msgstr "Ei koskaan"
+
+#: includes/Main.php:383
+msgid "Some of the export parameters are missing."
+msgstr "Jotkut viennin muuttujat puuttuvat."
+
+#: includes/Settings/SettingsGeneral.php:112
+#: views/setup-wizard/paper-format.php:14
+msgid "Letter"
+msgstr "Letter-koko (USA)"
+
+#: includes/Settings/SettingsGeneral.php:111
+#: views/setup-wizard/paper-format.php:13
+msgid "A4"
+msgstr "A4 koko"
+
+#. translators: directory path
+#: includes/Documents/Invoice.php:246
+msgid "It looks like the temp folder (<code>%s</code>) is not writable, check the permissions for this folder! Without having write access to this folder, the plugin will not be able to email invoices."
+msgstr "Näyttää siltä, että temp-hakemisto (<code>%s</code>) on kirjoitussuojattu - tarkasta oikeudet tähän hakemistoon. Lisäosa tarvitsee kirjoitusoikeudet tähän hakemistoon jotta se voi lähettää sähköpostilla laskuja."
+
+#: includes/Settings/SettingsGeneral.php:66
+msgid "How do you want to view the PDF?"
+msgstr "Miten haluat näyttää PDF-tiedoston?"
+
+#: includes/Main.php:482 includes/Settings.php:234 includes/Settings.php:396
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Sivulle pääsy on rajoitettu. Tarvitset laajemmat oikeudet."
+
+#: includes/Documents/Invoice.php:469
+msgid "Enable invoice number column in the orders list"
+msgstr "Ota käyttöön laskun numerolle oma sarake Tilaukset-listalla"
+
+#: includes/Documents/Invoice.php:451
+msgid "Only when an invoice is already created/emailed"
+msgstr "Vain kun lasku on jo luotu/lähetetty sähköpostilla"
+
+#: includes/Documents/PackingSlip.php:76
+msgid "packing-slip"
+msgid_plural "packing-slips"
+msgstr[0] "lähetyslapu"
+msgstr[1] "lähetyslistat"
+
+#: includes/Documents/Invoice.php:503
+msgid "Disable for free orders"
+msgstr "Poista käytöstä maksuttomille tilaukselle"
